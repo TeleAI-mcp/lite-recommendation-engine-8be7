@@ -1,2 +1,3 @@
-# lite-recommendation-engine-8be7
-Automated issue comment bot repository
+# Lite Recommendation Engine 8Be7
+
+Automated issue comment bot repository.
